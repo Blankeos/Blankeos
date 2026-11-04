@@ -42,6 +42,8 @@ Professionally, I do React, but I genuinely enjoy **SolidJS** personally.
 - [🛸 spacetime-studio](https://github.com/Blankeos/spacetimedb-studio) - SpacetimeDB Studio like Prisma Studio / Drizzle-Kit Studio.
 - [🧠 modelcli](https://github.com/blankeos/modelcli) - Call any LLM from the command line via models.dev.
 - [🤖 model-catalog](https://github.com/blankeos/model-catalog) - A tiny JS/TS library and CLI for building AI model catalogs and listing
+- [🟩 hostable](https://hostable.pages.dev) - Host Minecraft (+ mods), Palworld and ARK servers on your own VPS. TUI, CLI and optional web admin, no Docker. Built w/ Rust.
+- [🦅 kondor](https://github.com/blankeos/kondor) - Find and clear `node_modules`, `target` and other build leftovers across all your projects, from a TUI.
 - [♐ lazygitrs](https://github.com/blankeos/lazygitrs) - A faster, memory-safe, more ergonomic slopfork of lazygit (w/ AI commit gen, better diff).
 - [💠 solid-sileo](https://github.com/Blankeos/sileo) - An opinionated, physics-based toast notification library for SolidJS (port).
 - [🐲 bagon-hooks](https://github.com/blankeos/bagon-hooks) - Extremely handy hooks but for Solid. (semi-port of mantine-hooks)
