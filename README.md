@@ -33,6 +33,7 @@ Professionally, I do React, but I genuinely enjoy **SolidJS** personally.
 - [🐼 iconmate](https://github.com/Blankeos/iconmate) - Easier way to add icons to your app without any dependencies, written in Rust!
 - [🦀 crabcode](http://github.com/blankeos/crabcode) - AI CLI Coding Agent in pure rust.
 - [💌 crabenv](http://github.com/blankeos/crabenv) - An env var management standard + CLI for any project, written in rust.
+- [🚀 crabploy](https://github.com/Blankeos/crabploy) - Self-hosted deploys, CLI-first. A simple Dokploy/Haloy alternative in Rust.
 - [☁️ cftun](http://github.com/blankeos/cftun) - A tiny Rust CLI that turns Cloudflare Tunnel into a free, persistent ngrok alternative for webhooks.
 - [🍽️ uplate](https://github.com/blankeos/uplate) - CLI for initializing/upgrading boilerplates from git.
 - [📃 gittydocs](http://github.com/blankeos/gittydocs) - The most low-friction documentation framework w/ out-of-the-box partial search, ai-friendliness, and easy deployment. Built w/ Solid+Vike.
