@@ -35,6 +35,7 @@ Professionally, I do React, but I genuinely enjoy **SolidJS** personally.
 - [💌 crabenv](http://github.com/blankeos/crabenv) - An env var management standard + CLI for any project, written in rust.
 - [🚀 crabploy](https://github.com/Blankeos/crabploy) - Self-hosted deploys, CLI-first. A simple Dokploy/Haloy alternative in Rust.
 - [☁️ cftun](http://github.com/blankeos/cftun) - A tiny Rust CLI that turns Cloudflare Tunnel into a free, persistent ngrok alternative for webhooks.
+- [🎬 matteframe](https://github.com/Blankeos/matteframe) - A tiny Mac menu bar app that frames a perfect 16:9 area for OBS recordings. Built w/ Blood.
 - [🍽️ uplate](https://github.com/blankeos/uplate) - CLI for initializing/upgrading boilerplates from git.
 - [📃 gittydocs](http://github.com/blankeos/gittydocs) - The most low-friction documentation framework w/ out-of-the-box partial search, ai-friendliness, and easy deployment. Built w/ Solid+Vike.
 - [🐣 cobblepedia](http://github.com/blankeos/cobblepedia) - Fastest cobblemon (pokemon in minecraft) wikipedia for vim-nerds.
